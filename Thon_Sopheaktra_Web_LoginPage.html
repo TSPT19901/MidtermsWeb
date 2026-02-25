@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="globals.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=SN+Pro:ital,wght@0,200..900;1,200..900&family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <title>Thon Sopheaktra</title>
+   
+</head>
+
+<body class="flex flex-col justify-center items-center">
+    <div class="flex flex-col justify-center-safe items-center" >
+        <div class="pt-4 flex flex-col justify-center-safe items-center">
+            <h2 class="winky-sans text-4xl">Welcome To Clinical Information</h2>
+            <h2 class="winky-sans text-4xl">login system</h2>
+        </div>
+        <p class="winky-sans text-xl pt-3">Please fill your information into the form</p>
+        <br>
+
+        <form class="border border-gray-100 bg-gray-100 w-80 h-60 flex justify-center place-items-center rounded-2xl">
+            <div class="flex flex-col justify-center items-center space-y-5">
+
+                <div>
+                    <label for="name" class="text">Username ro ID:</label>
+                    <div>
+                        <input type="text" id="name" name="name" class="w-65 h-8 rounded placeholder:pl-1.5" placeholder="Input Your Name" required>
+                    </div>
+                </div>
+
+                <div>
+                    <label for="password" class="text" >Password:</label>
+                    <div>
+                        <input type="password" id="password" class="w-65 h-8 rounded placeholder:pl-1.5" name="password" placeholder="Password" required>
+                    </div>
+                </div>
+
+                
+                <input type="submit" value="Submit" id="submit" class="border border-gray-300 bg-gray-300 rounded w-50 hover:scale-105 transition-transform duration-150">
+            </div>
+        </form>
+
+        <!-- OR divider -->
+        <div class="pt-2">OR</div>
+
+        <div class="">
+            <a href="https://accounts.google.com/v3/signin/identifier?authuser=0&continue=https%3A%2F%2Fmyaccount.google.com%2F&ec=GAlAwAE&hl=km&service=accountsettings&flowName=GlifWebSignIn&flowEntry=AddSession&dsh=S-1877468023%3A1769234931321298" target="_blank" id="link">
+            <div class="border border-gray-100 bg-gray-200 w-70 h-12 flex justify-center rounded hover:scale-105 transition-transform duration-150">
+                <table>
+                    <tr>
+                        <td>
+                            <img src="https://imgs.search.brave.com/RZxELxZzJs3qJxJE1avulBEXKTFOvZRmP_DxThI15wU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9sb2dv/cy13b3JsZC5uZXQv/d3AtY29udGVudC91/cGxvYWRzLzIwMjAv/MDkvR29vZ2xlLVN5/bWJvbC03MDB4Mzk0/LnBuZw" width="35">
+                        </td>
+                        <td><strong>Continue with Google</strong></td>
+                    </tr>
+                </table>
+            </div>
+        </a>
+        <a class="border border-gray-100 bg-gray-100" href="https://signup.live.com/signup?contextid=ADF98F524D5222DC&opid=D62D61386443F9D5&bk=1769235374&sru=https://login.live.com/oauth20_authorize.srf%3fclient_id%3d81feaced-5ddd-41e7-8bef-3e20a2689bb7%26client_id%3d81feaced-5ddd-41e7-8bef-3e20a2689bb7%26contextid%3dADF98F524D5222DC%26opid%3dD62D61386443F9D5%26mkt%3dEN-US%26lc%3d1033%26bk%3d1769235375%26uaid%3dff4b210ae47b4671980553cb9befd512&lw=easi2&fl=1&uiflavor=web&fluent=2&client_id=000000004831683A&lic=1&mkt=EN-US&lc=1033&uaid=ff4b210ae47b4671980553cb9befd512" target="_blank" id="link">
+            <div class="border border-gray-100 bg-gray-200 w-70 h-12 flex justify-center rounded hover:scale-105 transition-transform duration-150">
+                <table id="tb1">
+                <tr>
+                    <td>
+                        <img src="https://imgs.search.brave.com/IY6sX2z-2a56kuoR7Ns5eVFJp172yjnPdlOJCbjwJW0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/ZnJlZXBuZ2xvZ29z/LmNvbS91cGxvYWRz/L21pY3Jvc29mdC13/aW5kb3ctbG9nby1l/bWJsZW0tMC5wbmc" width="25">
+
+                    </td>
+                    <td><strong>Continue with Microsoft</strong></td>
+                </tr> 
+            </table>
+        </div>
+    </a>
+        </div>
+        <div>
+            <table>
+            <tr>
+                <td>
+                <p>Don't have account?</p>
+                </td>
+                <td>
+                <p class="text-blue-700  hover:text-blue-300 transition-all duration-150 "><a href="#" >Sign Up</a></p>
+                </td>
+            </tr>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
